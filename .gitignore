@@ -1,0 +1,19 @@
+# Personal / local
+exclusions.json
+.env
+.env.*
+*.pem
+*.p12
+*.key
+.DS_Store
+
+# Dependencies & build
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# Editor
+.idea/
+.vscode/
+*.swp
